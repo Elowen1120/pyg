@@ -1,0 +1,167 @@
+.w {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  height: 84px;
+}
+
+.logo {
+  padding-top: 18px;
+}
+
+.loginarea {
+  height: 487px;
+  background: url(../upload/login/bg.png) no-repeat;
+  margin-bottom: 20px;
+}
+
+.poster {
+  float: left;
+  height: 100%;
+}
+
+.tab {
+  float: left;
+  width: 372px;
+  height: 360px;
+  margin-top: 60px;
+  padding: 0 35px;
+  background-color: #fff;
+}
+
+.tab_nav {
+  width: 302px;
+  height: 60px;
+  padding: 0 10px;
+  line-height: 60px;
+}
+
+.tab_nav a {
+  font-size: 18px;
+}
+
+.tab_nav a[data-nav="0"] {
+  float: left;
+}
+
+.tab_nav a[data-nav="1"] {
+  float: right;
+}
+
+.tab_nav i {
+  display: inline-block;
+  width: 1px;
+  height: 21px;
+  margin: 22px 68px 0;
+  background-color: #ededed;
+}
+
+.tab_pane {
+  width: 302px;
+  height: 300px;
+  background-color: #fff;
+}
+
+.tab_pane ul .hint {
+  height: 25px;
+  padding-left: 10px;
+  margin-bottom: 10px;
+  background-color: #fffdee;
+  border: 1px solid #f5eecf;
+  line-height: 25px;
+}
+
+.tab_pane ul li .inp {
+  width: 302px;
+  height: 36px;
+  padding-left: 48px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  color: #b2b2b2;
+}
+
+.tab_pane ul li input:hover {
+  border: 1px solid #3aa2e4;
+}
+
+.tab_pane ul li input[name="account"] {
+  background: url(../images/login/account.png) no-repeat left top;
+}
+
+.tab_pane ul li input[name="pw"] {
+  background: url(../images/login/password.png) no-repeat left top;
+}
+
+.tab_pane ul li .agree {
+  float: left;
+}
+
+.tab_pane ul li .agree input {
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+.tab_pane ul li .forget {
+  float: right;
+}
+
+.tab_pane ul li input[type="submit"] {
+  width: 302px;
+  height: 41px;
+  margin: 20px 0;
+  background-color: #c81623;
+  font-size: 16px;
+  color: #fff;
+}
+
+.tab_pane ul li.app {
+  margin-left: -20px;
+}
+
+.tab_pane ul li.app a {
+  padding-left: 25px;
+  font-size: 14px;
+  color: #1474af;
+}
+
+.tab_pane .code {
+  width: 302px;
+  height: 220px;
+  padding: 10px 50px;
+}
+
+.tab_pane .code img {
+  width: 200px;
+  height: 200px;
+}
+
+.tab_pane p {
+  font-size: 16px;
+  text-align: center;
+}
+
+/* 下面版权模块mod_copyright */
+.mod_copyright {
+  text-align: center;
+}
+
+.mod_copyright ul {
+  margin-top: 4px;
+  margin-left: 115px;
+  height: 42px;
+  line-height: 42px;
+}
+
+.mod_copyright ul li {
+  float: left;
+}
+
+.mod_copyright ul li:nth-child(2n) {
+  width: 1px;
+  height: 12px;
+  margin: 16px 15px 0;
+  background-color: #666;
+}

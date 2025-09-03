@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人注册</title>
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+  <div class="w">
+    <header>
+      <div class="logo">
+        <a href="./index.html"><img src="./images/logo.png" alt=""></a>
+      </div>
+    </header>
+    <div class="registerarea">
+      <h3>
+        注册新用户
+        <div class="login">我有账号，去<a href="./login.html">登录</a></div>
+      </h3>
+      <div class="reg_form">
+        <form action="" name="register" autocomplete="off">
+          <ul>
+            <li>
+              <label for="uname">用户名：</label><input type="text" class="inp" id="uname" required>
+              <span></span>
+            </li>
+            <li>
+              <label for="cpnum">手机号：</label><input type="text" class="inp" id="cpnum" required>
+              <span></span>
+            </li>
+            <li>
+              <label for="vcode">短信验证码：</label><input type="text" class="inp" id="vcode" required>
+              <a href="javascript:;" class="vcode">发送验证码</a>
+            </li>
+            <li>
+              <label for="password">登录密码：</label><input type="password" class="inp" id="password" required>
+              <span></span>
+            </li>
+            <!-- <li class="safe">安全程度:
+              <em class="ruo">弱</em>
+              <em class="zhong">中</em>
+              <em class="qiang">强</em>
+            </li> -->
+            <li>
+              <label for="confirm">确认密码：</label><input type="password" class="inp" id="confirm" required>
+              <span></span>
+            </li>
+            <li class="agree">
+              <input type="checkbox" name="agree">同意协议并制作
+              <a href="#">《用户服务协议和隐私政策》</a>
+            </li>
+            <li>
+              <input type="submit" name="btn" value="提交注册">
+            </li>
+          </ul>
+        </form>
+      </div>
+    </div>
+    <footer>
+      <!-- 下面版权模块mod_copyright -->
+      <div class="mod_copyright">
+        <ul>
+          <li><a href="#">关于我们</a></li>
+          <li></li>
+          <li><a href="#">联系我们</a></li>
+          <li></li>
+          <li><a href="#">联系客服</a></li>
+          <li></li>
+          <li><a href="#">商家入驻</a></li>
+          <li></li>
+          <li><a href="#">营销中心</a></li>
+          <li></li>
+          <li><a href="#">手机品优购</a></li>
+          <li></li>
+          <li><a href="#">友情链接</a></li>
+          <li></li>
+          <li><a href="#">销售联盟</a></li>
+          <li></li>
+          <li><a href="#">品优购社区</a></li>
+          <li></li>
+          <li><a href="#">品优购公益</a></li>
+          <li></li>
+          <li><a href="#">English Site</a></li>
+          <li></li>
+          <li><a href="#">Contact U</a></li>
+        </ul>
+        <p>
+          地址：北京市昌平区建材城西路金燕龙办公楼一层 邮编：100096 电话：400-618-4000 传真：010-82935100 邮箱: zhanghj+itcast.cn <br>
+          京ICP备08001421号京公网安备110108007702
+        </p>
+      </div>
+    </footer>
+  </div>
+  <script src="./js/register.js"></script>
+</body>
+
+</html>

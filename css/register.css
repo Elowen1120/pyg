@@ -1,0 +1,168 @@
+.w {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  height: 84px;
+  border-bottom: 2px solid #c81523;
+}
+
+.logo {
+  padding-top: 18px;
+}
+
+.registerarea {
+  height: 522px;
+  border: 1px solid #ccc;
+  margin-top: 20px;
+}
+
+.registerarea h3 {
+  height: 42px;
+  border-bottom: 1px solid #ccc;
+  background-color: #ececec;
+  line-height: 42px;
+  padding: 0 10px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.login {
+  float: right;
+  font-size: 14px;
+}
+
+.login a {
+  color: #c81523;
+}
+
+.reg_form {
+  width: 525px;
+  margin: 50px auto 0;
+}
+
+.reg_form ul li {
+  margin-bottom: 20px;
+}
+
+.reg_form ul li label {
+  display: inline-block;
+  width: 88px;
+  height: 37px;
+  line-height: 37px;
+  text-align: right;
+}
+
+.reg_form ul li .inp {
+  width: 242px;
+  height: 37px;
+  padding-left: 10px;
+  border: 1px solid #ccc;
+  vertical-align: top;
+}
+
+.reg_form ul li .vcode {
+  display: inline-block;
+  width: 100px;
+  height: 37px;
+  margin-left: 10px;
+  background-color: #cf2323;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  line-height: 37px;
+  color: #fff;
+}
+
+.reg_form ul li .vcode:hover {
+  border: 1px solid #c81523;
+}
+
+.error {
+  color: #c81523;
+}
+
+.error_icon,
+.success_icon {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-top: -2px;
+  margin-right: 5px;
+  background: url(../images/error.png) no-repeat;
+  vertical-align: middle;
+}
+
+.success {
+  color: #008000;
+}
+
+.success_icon {
+  background: url(../images/success.png) no-repeat;
+}
+
+/* .safe {
+  padding-left: 161px;
+}
+
+.safe em {
+  padding: 0 12px;
+  color: #fff;
+}
+
+.ruo {
+  background-color: #de1111;
+}
+
+.zhong {
+  background-color: #f79100;
+}
+
+.qiang {
+  background-color: #40b83f;
+} */
+
+.agree {
+  padding-left: 88px;
+}
+
+.agree input {
+  vertical-align: middle;
+}
+
+.agree a {
+  color: #1ba1e6;
+}
+
+input[name="btn"] {
+  width: 200px;
+  height: 34px;
+  margin: 20px 0 0 113px;
+  background-color: #c81623;
+  font-size: 14px;
+  color: #fff;
+}
+
+/* 下面版权模块mod_copyright */
+.mod_copyright {
+  text-align: center;
+}
+
+.mod_copyright ul {
+  margin-top: 4px;
+  margin-left: 115px;
+  height: 42px;
+  line-height: 42px;
+}
+
+.mod_copyright ul li {
+  float: left;
+}
+
+.mod_copyright ul li:nth-child(2n) {
+  width: 1px;
+  height: 12px;
+  margin: 16px 15px 0;
+  background-color: #666;
+}

@@ -1,0 +1,128 @@
+.nav {
+  overflow: hidden;
+}
+
+.sk {
+  position: absolute;
+  left: 190px;
+  top: 40px;
+  padding: 3px 0 0 14px;
+  border-left: 1px solid #c81523;
+}
+
+.sk_list ul li {
+  float: left;
+}
+
+.sk_list ul li a {
+  display: block;
+  padding: 0 30px;
+  line-height: 47px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+}
+
+.sk_con ul li {
+  float: left;
+}
+
+.sk_con ul li a {
+  display: block;
+  padding: 0 20px;
+  line-height: 49px;
+  font-size: 14px;
+}
+
+.sk_con ul li:last-child a::after {
+  display: inline-block;
+  font-family: 'icomoon';
+  content: '';
+  margin-left: 5px;
+  transition: transform .3s ease;
+}
+
+.sk_con ul li:last-child a:hover::after {
+  transform: rotate(180deg);
+  transform-origin: 50% 55%;
+}
+
+.sk_hd {
+  margin-bottom: 25px;
+}
+
+.sk_bd {
+  width: 1213px;
+}
+
+.sk_bd ul li {
+  overflow: hidden;
+  float: left;
+  margin: 20px 13px 20px 0;
+  padding: 5px;
+  width: 290px;
+  height: 460px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+}
+
+.sk_bd ul li:hover {
+  border: 1px solid #c81523;
+}
+
+.sk_bd ul li a img {
+  width: 280px;
+  height: 280px;
+  border-radius: 10px;
+}
+
+.sk_bd ul li a .below {
+  padding: 10px;
+}
+
+.sk_bd ul li a .below h2 {
+  color: #000;
+  font-weight: 400;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sk_bd ul li a .below .sk_feature {
+  min-height: 21px;
+  margin-top: 4px;
+  font-size: 14px;
+  color: #c13944;
+}
+
+.sk_bd ul li a .below .details {
+  display: flex;
+  align-items: bottom;
+  padding: 5px 0;
+  font-size: 16px;
+}
+
+.sk_bd ul li a .below .details .price {
+  padding-right: 5px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.sk_bd ul li a .below .details .address {
+  color: #4c5462;
+  line-height: 30px;
+}
+
+.sk_bd ul li a .below .ensure {
+  font-size: 14px;
+}
+
+.sk_bd ul li a .below .info {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #7a7a7a;
+}
+
+.sk_bd ul li a .below .info .shop:hover {
+  color: #c81523;
+}
